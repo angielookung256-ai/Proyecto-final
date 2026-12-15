@@ -67,7 +67,7 @@ consejos_carton = [
     "El carton va seco al tacho azul.",
 ]
 
-#TUTORIALES(VIDEOS DE YOUTUBE) PARA RECICLAR
+#TUTORIALES PARA RECICLAR
 tutoriales = [
     "https://youtu.be/YgES1DyjeGs?si=FVQayF-_6j26gHGi",
     "https://youtu.be/0i99_Lkvjm0?si=iiiyoEUb9QdVQLap",
@@ -206,7 +206,6 @@ async def clasificar(ctx):
     ruta = os.path.join("imagenes", archivo.filename)
     await archivo.save(ruta)
 
-    # si algo falla, el bot te dice el error en Discord en vez de quedarse callado
     try:
         clase, confianza = detect_basura(
             path_image=ruta,
