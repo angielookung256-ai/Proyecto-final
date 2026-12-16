@@ -129,7 +129,6 @@ RUTA_ETIQUETAS = modelos["basura"][1]
 
 
 #BUSCA EL TIPO DE BASURA SEGUN LA CLASE DETECTADA POR EL MODELO
-#(acepta nombres en español, con o sin tilde, y en inglés)
 def buscar_tipo(clase):
     clase = str(clase).lower()
     palabras = {
